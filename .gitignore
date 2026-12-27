@@ -135,3 +135,8 @@ utils/token_indicies/*
 
 # Unsharded megatron data, which we explicitly don't want to track with git.
 /pythia_pile_idxmaps/*
+
+# hypermemory experiment
+data/
+results/
+__pycache__/
